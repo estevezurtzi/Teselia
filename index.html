@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex Teselia | Gen V</title>
+    <link rel="icon" href="/img/logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scanlines"></div>
+    
+    <header class="top-bar">
+        <div class="logo">
+            <span class="logo-text">POKÉDEX TESELIA</span>
+            <span class="region-text">GEN V</span>
+        </div>
+        <div class="controls">
+            <div class="search-wrapper">
+                <input type="text" id="search" placeholder="BUSCAR POKÉMON..." autocomplete="off">
+            </div>
+            <div class="type-filters">
+                <select id="type-filter-1">
+                    <option value="all">SELECCIONA TIPO 1</option>
+                </select>
+                <select id="type-filter-2">
+                    <option value="all">SELECCIONA TIPO 2</option>
+                </select>
+            </div>
+            <button id="theme-toggle" class="theme-toggle" title="Cambiar tema">🌙</button>
+        </div>
+    </header>
+
+    <main id="pokedex-grid" class="grid">
+        <div class="loading">INICIALIZANDO SISTEMA...</div>
+    </main>
+
+    <!-- Modal para Detalles -->
+    <div id="pokemon-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div id="modal-body">
+                <!-- Información detallada aquí -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
